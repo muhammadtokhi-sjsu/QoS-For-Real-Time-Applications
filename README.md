@@ -226,13 +226,13 @@ QoS applied on bottleneck interface.
 - VoIP packets halted during congestion
 - High jitter and packet loss
 - Unacceptable real-time performance
-![WireShark Capture](Results/fifo_capture.png)
+![WireShark Capture1](results/fifo_capture.png)
 
 ### With LLQ QoS
 - VoIP maintained continuous transmission
 - Guaranteed **32 Kbps** bandwidth
 - Stable real-time communication
-![WireShark Capture](Results/llq_capture.png)
+![WireShark Capture2](results/llq_capture.png)
 
 ---
 
