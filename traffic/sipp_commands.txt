@@ -1,0 +1,9 @@
+VOIP Server
+sipp -sn uac_pcap -i 192.168.56.25 -p 5060 \
+-mi 192.168.56.25 -mp 5000 192.168.2.2:5060 \
+-trace_msg -trace_err -r 1 -rp 5000 -l 2
+
+
+VOIP Client
+sipp -sn uas -rtp_echo -i 192.168.2.2 -p 5060 \
+-mi 192.168.2.2 -mp 4000 -trace_msg -trace_err
